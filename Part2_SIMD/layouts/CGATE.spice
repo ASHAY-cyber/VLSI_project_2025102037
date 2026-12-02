@@ -1,0 +1,46 @@
+.option scale=0.09u
+.subckt CGATE C MODE CIN CINB vdd gnd
+M1000 vdd MODE MODEB vdd pfet w=8 l=2
++  ad=480 pd=156 as=80 ps=36
+M1001 gnd MODE MODEB Gnd nfet w=4 l=2
++  ad=280 pd=116 as=40 ps=28
+M1002 CINB MODEB vdd vdd pfet w=20 l=2
++  ad=320 pd=72 as=0 ps=0
+M1003 CINB C Gn/a_14_12# Gnd nfet w=20 l=2
++  ad=200 pd=60 as=320 ps=72
+M1004 vdd C CINB vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1005 Gn/a_14_12# MODEB gnd Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1006 CIN MODE C vdd pfet w=8 l=2
++  ad=80 pd=36 as=224 ps=72
+M1007 CIN MODEB C Gnd nfet w=4 l=2
++  ad=64 pd=40 as=40 ps=28
+M1008 gnd MODE CIN Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+C0 C CINB 0.37fF
+C1 MODEB MODE 0.11fF
+C2 vdd CIN 0.23fF
+C3 MODE CIN 0.20fF
+C4 MODEB CIN 0.12fF
+C5 vdd CINB 0.41fF
+C6 vdd C 0.34fF
+C7 gnd MODE 0.02fF
+C8 Gn/a_14_12# C 0.01fF
+C9 MODE CINB 0.01fF
+C10 MODE C 0.17fF
+C11 MODEB CINB 0.29fF
+C12 MODEB C 0.12fF
+C13 gnd CIN 0.04fF
+C14 C CIN 0.01fF
+C15 MODE vdd 0.31fF
+C16 Gn/a_14_12# MODE 0.01fF
+C17 MODEB vdd 0.45fF
+C18 vdd Gnd 12.95fF
+C19 gnd Gnd 1.01fF
+C20 CIN Gnd 0.11fF
+C21 MODEB Gnd 0.29fF
+C22 C Gnd 0.23fF
+C23 MODE Gnd 0.24fF
+C24 CINB Gnd 0.11fF
+.ends

@@ -1,0 +1,73 @@
+magic
+tech scmos
+timestamp 1796143324
+<< checkpaint >>
+rect -73 72 215 167
+rect -73 -29 223 72
+rect -67 -67 223 -29
+<< nwell >>
+rect -6 38 148 100
+<< metal1 >>
+rect 0 90 134 94
+rect 0 0 148 4
+<< m2contact >>
+rect 134 90 142 95
+rect 148 0 156 5
+<< metal3 >>
+rect 3 42 6 51
+rect 12 33 15 47
+rect 39 42 42 51
+rect 48 42 51 59
+rect 57 25 60 47
+rect 66 42 69 59
+rect 75 25 78 47
+rect 84 42 87 51
+rect 93 42 96 51
+rect 102 33 105 47
+rect 111 42 114 51
+<< m4contact >>
+rect 47 59 52 64
+rect 65 59 70 64
+rect 2 51 7 56
+rect 38 51 43 56
+rect 11 28 16 33
+rect 83 51 88 56
+rect 92 51 97 56
+rect 110 51 115 56
+rect 101 28 106 33
+rect 56 20 61 25
+rect 74 20 79 25
+<< metal4 >>
+rect 52 60 65 63
+rect 7 52 38 55
+rect 43 52 83 55
+rect 97 52 110 55
+rect 16 29 101 32
+rect 61 21 74 24
+use TGG  Gt
+timestamp 1796143324
+transform 1 0 72 0 1 0
+box 0 0 45 100
+use NAND2_X2_5  Gn
+timestamp 1796143324
+transform 1 0 27 0 1 0
+box 0 0 45 100
+use INV1  Gm
+timestamp 1796143324
+transform 1 0 0 0 1 0
+box 0 0 27 100
+<< labels >>
+rlabel metal4 56 21 61 24 0 C
+port 1 nsew
+rlabel metal4 11 29 16 32 0 MODE
+port 2 nsew
+rlabel metal4 92 52 97 55 0 CIN
+port 3 nsew
+rlabel metal4 47 60 52 63 0 CINB
+port 4 nsew
+rlabel m2contact 134 90 142 94 0 vdd
+port 5 nsew
+rlabel m2contact 148 0 156 4 0 gnd
+port 6 nsew
+rlabel metal4 2 52 7 55 0 MODEB
+<< end >>
