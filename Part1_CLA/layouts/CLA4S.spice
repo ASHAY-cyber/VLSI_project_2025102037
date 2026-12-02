@@ -1,0 +1,856 @@
+.option scale=0.09u
+.subckt CLA4S a0 a1 a2 a3 ab0 ab1 ab2 ab3 b0 b1 b2 b3 bb0 bb1 bb2 bb3 c0 c0b c4 s0
++ s1 s2 s3 vdd gnd
+M1000 T30b T32 vdd vdd pfet w=8 l=2
++  ad=128 pd=48 as=8934 ps=2698
+M1001 T30b T10 T30b/a_14_24# Gnd nfet w=8 l=2
++  ad=80 pd=36 as=128 ps=48
+M1002 vdd T10 T30b vdd pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1003 T30b/a_14_24# T32 gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=5144 ps=1940
+M1004 s0 p0 c0 vdd pfet w=24 l=2
++  ad=600 pd=98 as=240 ps=68
+M1005 s0/a_14_20# p0 gnd Gnd nfet w=12 l=2
++  ad=84 pd=38 as=0 ps=0
+M1006 vdd pb0 s0/a_41_44# vdd pfet w=24 l=2
++  ad=0 pd=0 as=168 ps=62
+M1007 c0 pb0 s0 Gnd nfet w=12 l=2
++  ad=120 pd=44 as=300 ps=74
+M1008 s0/a_41_44# c0 s0 vdd pfet w=24 l=2
++  ad=0 pd=0 as=0 ps=0
+M1009 s0 c0 s0/a_14_20# Gnd nfet w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1010 vdd tb2 t2 vdd pfet w=16 l=2
++  ad=0 pd=0 as=160 ps=52
+M1011 gnd tb2 t2 Gnd nfet w=8 l=2
++  ad=0 pd=0 as=80 ps=36
+M1012 s1 p1 c1 vdd pfet w=24 l=2
++  ad=600 pd=98 as=480 ps=156
+M1013 s1/a_14_20# p1 gnd Gnd nfet w=12 l=2
++  ad=84 pd=38 as=0 ps=0
+M1014 vdd pb1 s1/a_41_44# vdd pfet w=24 l=2
++  ad=0 pd=0 as=168 ps=62
+M1015 c1 pb1 s1 Gnd nfet w=12 l=2
++  ad=248 pd=92 as=300 ps=74
+M1016 s1/a_41_44# c1 s1 vdd pfet w=24 l=2
++  ad=0 pd=0 as=0 ps=0
+M1017 s1 c1 s1/a_14_20# Gnd nfet w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1018 s2 pb2 c2b vdd pfet w=16 l=2
++  ad=400 pd=82 as=480 ps=124
+M1019 c2b p2 s2 Gnd nfet w=8 l=2
++  ad=320 pd=124 as=200 ps=66
+M1020 vdd p2 s2/a_41_44# vdd pfet w=16 l=2
++  ad=0 pd=0 as=112 ps=46
+M1021 s2 c2b s2/a_14_24# Gnd nfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1022 s2/a_41_44# c2b s2 vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1023 s2/a_14_24# pb2 gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1024 s3 p3 c3 vdd pfet w=32 l=2
++  ad=800 pd=114 as=920 ps=244
+M1025 s3 c3 s3/a_14_16# Gnd nfet w=16 l=2
++  ad=400 pd=82 as=112 ps=46
+M1026 vdd pb3 s3/a_41_44# vdd pfet w=32 l=2
++  ad=0 pd=0 as=224 ps=78
+M1027 s3/a_14_16# p3 gnd Gnd nfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1028 s3/a_41_44# c3 s3 vdd pfet w=32 l=2
++  ad=0 pd=0 as=0 ps=0
+M1029 c3 pb3 s3 Gnd nfet w=16 l=2
++  ad=480 pd=124 as=0 ps=0
+M1030 p0 a0 p0_n3 vdd pfet w=16 l=2
++  ad=400 pd=82 as=576 ps=168
+M1031 p0_n3 ab0 vdd vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1032 p0/a_68_24# bb0 p0 Gnd nfet w=8 l=2
++  ad=56 pd=30 as=344 ps=102
+M1033 p0 b0 p0/a_14_24# Gnd nfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1034 p0_n3 b0 p0 vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1035 vdd bb0 p0_n3 vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1036 p0/a_14_24# a0 gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1037 gnd ab0 p0/a_68_24# Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1038 T32/a_14_44# tb2 T32 vdd pfet w=16 l=2
++  ad=256 pd=64 as=160 ps=52
+M1039 vdd tb3 T32/a_14_44# vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1040 T32 tb2 gnd Gnd nfet w=4 l=2
++  ad=64 pd=40 as=0 ps=0
+M1041 gnd tb3 T32 Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1042 p1 a1 p1_n3 vdd pfet w=16 l=2
++  ad=400 pd=82 as=576 ps=168
+M1043 p1_n3 ab1 vdd vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1044 p1/a_68_24# bb1 p1 Gnd nfet w=8 l=2
++  ad=56 pd=30 as=344 ps=102
+M1045 p1 b1 p1/a_14_24# Gnd nfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1046 p1_n3 b1 p1 vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1047 vdd bb1 p1_n3 vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1048 p1/a_14_24# a1 gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1049 gnd ab1 p1/a_68_24# Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1050 T10_n1 tb1 vdd vdd pfet w=24 l=2
++  ad=768 pd=160 as=0 ps=0
+M1051 T10 tb0 T10_n1 vdd pfet w=24 l=2
++  ad=384 pd=80 as=0 ps=0
+M1052 T10 tb1 gnd Gnd nfet w=12 l=2
++  ad=408 pd=92 as=0 ps=0
+M1053 T10_n1 tb0 T10 vdd pfet w=24 l=2
++  ad=0 pd=0 as=0 ps=0
+M1054 vdd tb1 T10_n1 vdd pfet w=24 l=2
++  ad=0 pd=0 as=0 ps=0
+M1055 gnd tb0 T10 Gnd nfet w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1056 G20b_n2 g2 vdd vdd pfet w=25 l=2
++  ad=875 pd=170 as=0 ps=0
+M1057 gnd g2 G20b Gnd nfet w=10 l=2
++  ad=0 pd=0 as=300 ps=100
+M1058 G20b/a_41_12# G10 G20b Gnd nfet w=20 l=2
++  ad=320 pd=72 as=0 ps=0
+M1059 gnd t2 G20b/a_41_12# Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1060 G20b G10 G20b_n2 vdd pfet w=25 l=2
++  ad=400 pd=82 as=0 ps=0
+M1061 G20b_n2 t2 G20b vdd pfet w=25 l=2
++  ad=0 pd=0 as=0 ps=0
+M1062 p2 a2 p2_n3 vdd pfet w=16 l=2
++  ad=400 pd=82 as=576 ps=168
+M1063 p2_n3 ab2 vdd vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1064 p2/a_68_24# bb2 p2 Gnd nfet w=8 l=2
++  ad=56 pd=30 as=344 ps=102
+M1065 p2 b2 p2/a_14_24# Gnd nfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1066 p2_n3 b2 p2 vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1067 vdd bb2 p2_n3 vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1068 p2/a_14_24# a2 gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1069 gnd ab2 p2/a_68_24# Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1070 p3 a3 p3_n3 vdd pfet w=16 l=2
++  ad=400 pd=82 as=576 ps=168
+M1071 p3_n3 ab3 vdd vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1072 p3/a_68_24# bb3 p3 Gnd nfet w=8 l=2
++  ad=56 pd=30 as=344 ps=102
+M1073 p3 b3 p3/a_14_24# Gnd nfet w=8 l=2
++  ad=0 pd=0 as=56 ps=30
+M1074 p3_n3 b3 p3 vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1075 vdd bb3 p3_n3 vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1076 p3/a_14_24# a3 gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1077 gnd ab3 p3/a_68_24# Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1078 G32/a_14_44# tb3 vdd vdd pfet w=16 l=2
++  ad=256 pd=64 as=0 ps=0
+M1079 G32_n1 gb2 G32 Gnd nfet w=8 l=2
++  ad=280 pd=102 as=128 ps=48
+M1080 G32 gb2 G32/a_14_44# vdd pfet w=16 l=2
++  ad=240 pd=88 as=0 ps=0
+M1081 gnd gb3 G32_n1 Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1082 G32 gb3 vdd vdd pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1083 G32 tb3 G32_n1 Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1084 G10/a_14_44# tb1 vdd vdd pfet w=40 l=2
++  ad=640 pd=112 as=0 ps=0
+M1085 G10_n1 gb0 G10 Gnd nfet w=20 l=2
++  ad=700 pd=150 as=320 ps=72
+M1086 G10 gb0 G10/a_14_44# vdd pfet w=40 l=2
++  ad=600 pd=160 as=0 ps=0
+M1087 gnd gb1 G10_n1 Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1088 G10 gb1 vdd vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1089 G10 tb1 G10_n1 Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1090 c2b_n2 G10 vdd vdd pfet w=20 l=2
++  ad=700 pd=150 as=0 ps=0
+M1091 c2b/a_41_16# c0 c2b Gnd nfet w=16 l=2
++  ad=256 pd=64 as=0 ps=0
+M1092 gnd T10 c2b/a_41_16# Gnd nfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1093 c2b c0 c2b_n2 vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1094 c2b_n2 T10 c2b vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1095 gnd G10 c2b Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1096 tb0/a_14_44# b0 tb0 vdd pfet w=40 l=2
++  ad=640 pd=112 as=400 ps=100
+M1097 vdd a0 tb0/a_14_44# vdd pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1098 tb0 b0 gnd Gnd nfet w=10 l=2
++  ad=160 pd=52 as=0 ps=0
+M1099 gnd a0 tb0 Gnd nfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1100 tb1_n1 a1 vdd vdd pfet w=32 l=2
++  ad=1024 pd=192 as=0 ps=0
+M1101 tb1 b1 tb1_n1 vdd pfet w=32 l=2
++  ad=512 pd=96 as=0 ps=0
+M1102 tb1_n1 b1 tb1 vdd pfet w=32 l=2
++  ad=0 pd=0 as=0 ps=0
+M1103 vdd a1 tb1_n1 vdd pfet w=32 l=2
++  ad=0 pd=0 as=0 ps=0
+M1104 tb1 a1 gnd Gnd nfet w=16 l=2
++  ad=544 pd=100 as=0 ps=0
+M1105 gnd b1 tb1 Gnd nfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1106 vdd gb2 g2 vdd pfet w=16 l=2
++  ad=0 pd=0 as=160 ps=52
+M1107 gnd gb2 g2 Gnd nfet w=8 l=2
++  ad=0 pd=0 as=80 ps=36
+M1108 tb2/a_14_44# b2 tb2 vdd pfet w=32 l=2
++  ad=512 pd=96 as=320 ps=84
+M1109 gnd a2 tb2 Gnd nfet w=8 l=2
++  ad=0 pd=0 as=128 ps=48
+M1110 vdd a2 tb2/a_14_44# vdd pfet w=32 l=2
++  ad=0 pd=0 as=0 ps=0
+M1111 tb2 b2 gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1112 tb3/a_14_44# b3 tb3 vdd pfet w=24 l=2
++  ad=384 pd=80 as=240 ps=68
+M1113 vdd a3 tb3/a_14_44# vdd pfet w=24 l=2
++  ad=0 pd=0 as=0 ps=0
+M1114 tb3 b3 gnd Gnd nfet w=6 l=2
++  ad=96 pd=44 as=0 ps=0
+M1115 gnd a3 tb3 Gnd nfet w=6 l=2
++  ad=0 pd=0 as=0 ps=0
+M1116 gb1 a1 vdd vdd pfet w=12 l=2
++  ad=192 pd=56 as=0 ps=0
+M1117 vdd b1 gb1 vdd pfet w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1118 gb1/a_14_20# a1 gnd Gnd nfet w=12 l=2
++  ad=192 pd=56 as=0 ps=0
+M1119 gb1 b1 gb1/a_14_20# Gnd nfet w=12 l=2
++  ad=120 pd=44 as=0 ps=0
+M1120 gb0 a0 vdd vdd pfet w=12 l=2
++  ad=192 pd=56 as=0 ps=0
+M1121 vdd b0 gb0 vdd pfet w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1122 gb0/a_14_20# a0 gnd Gnd nfet w=12 l=2
++  ad=192 pd=56 as=0 ps=0
+M1123 gb0 b0 gb0/a_14_20# Gnd nfet w=12 l=2
++  ad=120 pd=44 as=0 ps=0
+M1124 gb2 a2 vdd vdd pfet w=16 l=2
++  ad=256 pd=64 as=0 ps=0
+M1125 vdd b2 gb2 vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1126 gb2/a_14_16# a2 gnd Gnd nfet w=16 l=2
++  ad=256 pd=64 as=0 ps=0
+M1127 gb2 b2 gb2/a_14_16# Gnd nfet w=16 l=2
++  ad=160 pd=52 as=0 ps=0
+M1128 c1/a_14_44# tb0 vdd vdd pfet w=16 l=2
++  ad=256 pd=64 as=0 ps=0
+M1129 c1_n1 c0b c1 Gnd nfet w=8 l=2
++  ad=280 pd=102 as=0 ps=0
+M1130 c1 c0b c1/a_14_44# vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1131 gnd gb0 c1_n1 Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1132 c1 gb0 vdd vdd pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1133 c1 tb0 c1_n1 Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1134 gb3 a3 vdd vdd pfet w=8 l=2
++  ad=128 pd=48 as=0 ps=0
+M1135 gb3 b3 gb3/a_14_24# Gnd nfet w=8 l=2
++  ad=80 pd=36 as=128 ps=48
+M1136 vdd b3 gb3 vdd pfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1137 gb3/a_14_24# a3 gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1138 c3/a_14_44# T20b vdd vdd pfet w=40 l=2
++  ad=640 pd=112 as=0 ps=0
+M1139 c3_n1 c0b c3 Gnd nfet w=20 l=2
++  ad=700 pd=150 as=0 ps=0
+M1140 c3 c0b c3/a_14_44# vdd pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1141 gnd G20b c3_n1 Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1142 c3 G20b vdd vdd pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1143 c3 T20b c3_n1 Gnd nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1144 vdd p0 pb0 vdd pfet w=12 l=2
++  ad=0 pd=0 as=120 ps=44
+M1145 gnd p0 pb0 Gnd nfet w=6 l=2
++  ad=0 pd=0 as=60 ps=32
+M1146 T20b t2 vdd vdd pfet w=16 l=2
++  ad=256 pd=64 as=0 ps=0
+M1147 vdd T10 T20b vdd pfet w=16 l=2
++  ad=0 pd=0 as=0 ps=0
+M1148 T20b/a_14_16# t2 gnd Gnd nfet w=16 l=2
++  ad=256 pd=64 as=0 ps=0
+M1149 T20b T10 T20b/a_14_16# Gnd nfet w=16 l=2
++  ad=160 pd=52 as=0 ps=0
+M1150 c4/a_14_44# T30b vdd vdd pfet w=24 l=2
++  ad=384 pd=80 as=0 ps=0
+M1151 gnd G30b c4_n1 Gnd nfet w=12 l=2
++  ad=0 pd=0 as=420 ps=118
+M1152 c4 c0b c4/a_14_44# vdd pfet w=24 l=2
++  ad=360 pd=112 as=0 ps=0
+M1153 c4 T30b c4_n1 Gnd nfet w=12 l=2
++  ad=192 pd=56 as=0 ps=0
+M1154 c4_n1 c0b c4 Gnd nfet w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1155 c4 G30b vdd vdd pfet w=12 l=2
++  ad=0 pd=0 as=0 ps=0
+M1156 vdd p1 pb1 vdd pfet w=8 l=2
++  ad=0 pd=0 as=80 ps=36
+M1157 gnd p1 pb1 Gnd nfet w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1158 G30b_n2 G32 vdd vdd pfet w=10 l=2
++  ad=350 pd=110 as=0 ps=0
+M1159 G30b/a_41_24# G10 G30b Gnd nfet w=8 l=2
++  ad=128 pd=48 as=120 ps=64
+M1160 gnd G32 G30b Gnd nfet w=4 l=2
++  ad=0 pd=0 as=0 ps=0
+M1161 G30b G10 G30b_n2 vdd pfet w=10 l=2
++  ad=160 pd=52 as=0 ps=0
+M1162 gnd T32 G30b/a_41_24# Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1163 G30b_n2 T32 G30b vdd pfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1164 vdd p2 pb2 vdd pfet w=8 l=2
++  ad=0 pd=0 as=80 ps=36
+M1165 gnd p2 pb2 Gnd nfet w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1166 vdd p3 pb3 vdd pfet w=8 l=2
++  ad=0 pd=0 as=80 ps=36
+M1167 gnd p3 pb3 Gnd nfet w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+C0 p0/a_68_24# bb0 0.00fF
+C1 G30b_n2 G30b 0.10fF
+C2 tb1 G10_n1 0.19fF
+C3 p2_n3 a2 0.10fF
+C4 G30b_n2 T32 0.10fF
+C5 p2/a_14_24# a2 0.01fF
+C6 b2 ab2 0.00fF
+C7 T10 G10 1.08fF
+C8 pb2 gnd 0.08fF
+C9 a2 bb2 0.15fF
+C10 s1 c1 0.24fF
+C11 b3 tb3/a_14_44# 0.00fF
+C12 c0b gb1 0.06fF
+C13 c1 s1/a_14_20# 0.01fF
+C14 tb2 tb2/a_14_44# 0.01fF
+C15 G30b G10 0.62fF
+C16 gb0/a_14_20# a0 0.01fF
+C17 T32 G10 0.06fF
+C18 c4_n1 gnd 0.09fF
+C19 c1 vdd 0.99fF
+C20 c3/a_14_44# c0b 0.03fF
+C21 T30b g2 0.01fF
+C22 tb3 gnd 0.24fF
+C23 vdd ab3 0.16fF
+C24 gb1 G10_n1 0.23fF
+C25 p0 gnd 0.11fF
+C26 bb1 p1_n3 0.10fF
+C27 c3_n1 vdd 0.63fF
+C28 T10_n1 gb0 0.15fF
+C29 s1 gb0 0.02fF
+C30 gb2 tb3 0.00fF
+C31 c4/a_14_44# c4 0.01fF
+C32 p2 gnd 0.09fF
+C33 c0b pb2 0.06fF
+C34 vdd gnd 0.53fF
+C35 t2 tb2 0.11fF
+C36 tb2 G32 0.25fF
+C37 p0 p0_n3 0.02fF
+C38 p3 pb3 0.85fF
+C39 gb0 vdd 0.82fF
+C40 vdd gb2 0.71fF
+C41 c2b s2/a_14_24# 0.01fF
+C42 b1 p1_n3 0.11fF
+C43 c4 tb2 0.01fF
+C44 ab3 p3_n3 0.10fF
+C45 tb3 gb3 0.32fF
+C46 vdd p0_n3 0.46fF
+C47 a2 p2/a_68_24# 0.00fF
+C48 c3_n1 c3 0.23fF
+C49 T10 c0 0.02fF
+C50 s1/a_41_44# c0 0.01fF
+C51 p0 s0 0.00fF
+C52 a3 gb3 0.11fF
+C53 p1 b1 0.22fF
+C54 gb0 b0 0.19fF
+C55 c0b tb3 0.29fF
+C56 T10_n1 c0b 0.20fF
+C57 T10 tb0 0.33fF
+C58 s1 c0b 0.01fF
+C59 p3_n3 gnd 0.08fF
+C60 T20b c3_n1 0.40fF
+C61 b2 tb2 0.20fF
+C62 vdd gb3 0.56fF
+C63 c3 gnd 0.08fF
+C64 a1 tb1_n1 0.23fF
+C65 b0 p0_n3 0.36fF
+C66 vdd s0 0.09fF
+C67 gb1/a_14_20# gb1 0.01fF
+C68 tb1 gb1 0.13fF
+C69 p2_n3 p2 0.02fF
+C70 p2_n3 vdd 0.47fF
+C71 T32 tb2 0.20fF
+C72 b3 p3/a_14_24# 0.01fF
+C73 c0b p2 0.15fF
+C74 vdd c0b 1.27fF
+C75 tb1_n1 vdd 0.17fF
+C76 G20b/a_41_12# t2 0.01fF
+C77 G20b c3_n1 0.13fF
+C78 G32_n1 G10 0.08fF
+C79 bb2 p2 0.01fF
+C80 bb2 vdd 0.40fF
+C81 c2b gnd 0.17fF
+C82 pb1 c1 0.24fF
+C83 c2b_n2 pb2 0.04fF
+C84 G20b gnd 0.17fF
+C85 gb2 g2 0.17fF
+C86 vdd G10_n1 0.46fF
+C87 b2 tb2/a_14_44# 0.02fF
+C88 c1 c1/a_14_44# 0.01fF
+C89 a0 gnd 0.03fF
+C90 gb0 a0 0.25fF
+C91 c3 c0b 0.29fF
+C92 pb1 gnd 0.05fF
+C93 pb1 gb0 0.06fF
+C94 g2 gb3 0.06fF
+C95 T20b c0b 0.00fF
+C96 c4/a_14_44# T30b 0.00fF
+C97 p0_n3 a0 0.10fF
+C98 G30b_n2 gnd 0.08fF
+C99 c2b/a_41_16# c2b_n2 0.02fF
+C100 c1_n1 c1 0.12fF
+C101 p0 bb0 0.01fF
+C102 c0b g2 0.07fF
+C103 vdd c2b_n2 0.20fF
+C104 s2 pb2 0.01fF
+C105 G20b c0b 0.01fF
+C106 T10_n1 tb1 0.19fF
+C107 T30b tb2 0.00fF
+C108 G30b G32 0.09fF
+C109 bb3 ab3 0.14fF
+C110 G20b_n2 vdd 0.21fF
+C111 tb3 G32/a_14_44# 0.01fF
+C112 vdd bb0 0.40fF
+C113 T32 G32 0.00fF
+C114 a1 tb1 0.02fF
+C115 G10 gnd 0.24fF
+C116 b3 p3 0.33fF
+C117 vdd ab1 0.16fF
+C118 p0 pb0 0.36fF
+C119 G30b c4 0.27fF
+C120 gb0 G10 0.20fF
+C121 vdd tb1 0.64fF
+C122 pb1 c0b 0.11fF
+C123 gb0 c1_n1 0.12fF
+C124 tb0/a_14_44# b0 0.02fF
+C125 T10 G30b 0.06fF
+C126 T32/a_14_44# tb3 0.01fF
+C127 b0 bb0 0.00fF
+C128 vdd pb0 0.37fF
+C129 G30b_n2 c0b 0.20fF
+C130 c0b c1/a_14_44# 0.01fF
+C131 p2_n3 ab2 0.10fF
+C132 p0/a_68_24# a0 0.00fF
+C133 G30b T32 0.48fF
+C134 p2 s2 0.01fF
+C135 vdd s2 0.09fF
+C136 a2 p2 0.09fF
+C137 a2 vdd 0.46fF
+C138 p1 c1 0.56fF
+C139 a1 gb1 0.12fF
+C140 bb2 ab2 0.14fF
+C141 c1 c0 0.02fF
+C142 c2b_n2 c2b 0.34fF
+C143 c0b G10 0.01fF
+C144 vdd gb1 0.56fF
+C145 p1_n3 gnd 0.18fF
+C146 c1_n1 c0b 0.06fF
+C147 c1 tb0 0.51fF
+C148 T10 T30b/a_14_24# 0.00fF
+C149 G20b_n2 g2 0.13fF
+C150 G20b_n2 G20b 0.12fF
+C151 G10/a_14_44# G10 0.01fF
+C152 pb3 gnd 0.08fF
+C153 p1 gnd 0.10fF
+C154 ab0 p0_n3 0.10fF
+C155 G30b T30b/a_14_24# 0.01fF
+C156 tb0/a_14_44# a0 0.00fF
+C157 G10_n1 G10 0.29fF
+C158 p1 gb0 0.06fF
+C159 c0 gnd 0.04fF
+C160 tb2 gnd 0.24fF
+C161 T30b/a_14_24# T32 0.00fF
+C162 g2 G32/a_14_44# 0.01fF
+C163 bb0 a0 0.14fF
+C164 gb0 c0 0.44fF
+C165 tb0 gnd 0.26fF
+C166 c3 s3/a_41_44# 0.01fF
+C167 c4 T30b 0.13fF
+C168 tb2 gb2 0.28fF
+C169 G32 G32_n1 0.10fF
+C170 gb0 tb0 0.37fF
+C171 p2 pb2 0.24fF
+C172 vdd pb2 0.38fF
+C173 T10 T30b 0.30fF
+C174 c2b s2 0.22fF
+C175 G30b/a_41_24# G10 0.00fF
+C176 T32/a_14_44# g2 0.01fF
+C177 c4/a_14_44# c0b 0.01fF
+C178 G30b T30b 0.07fF
+C179 c3/a_14_44# c3 0.03fF
+C180 a3 tb3 0.10fF
+C181 tb2 gb3 0.06fF
+C182 c0b pb3 0.00fF
+C183 c2b_n2 G10 0.21fF
+C184 c0 s0 0.24fF
+C185 pb0 s0/a_41_44# 0.01fF
+C186 c4_n1 vdd 0.46fF
+C187 T30b T32 0.13fF
+C188 p1 c0b 0.06fF
+C189 T20b c3/a_14_44# 0.01fF
+C190 G20b_n2 G10 0.01fF
+C191 vdd tb3 0.76fF
+C192 c0b c0 0.60fF
+C193 c0b tb2 0.78fF
+C194 T10_n1 vdd 0.23fF
+C195 s1 vdd 0.09fF
+C196 vdd p0 0.48fF
+C197 gb2/a_14_16# gb2 0.01fF
+C198 tb0 c0b 0.07fF
+C199 a3 vdd 0.52fF
+C200 tb1 G10 0.16fF
+C201 a1 vdd 0.70fF
+C202 c0 G10/a_14_44# 0.02fF
+C203 p1 G10_n1 0.04fF
+C204 pb1 gb1 0.38fF
+C205 vdd p2 0.52fF
+C206 p0 b0 0.22fF
+C207 T30b T30b/a_14_24# 0.01fF
+C208 a2 ab2 0.00fF
+C209 T10 c1 0.09fF
+C210 s1/a_41_44# c1 0.00fF
+C211 t2 gnd 0.11fF
+C212 c2b pb2 0.27fF
+C213 G20b T20b/a_14_16# 0.01fF
+C214 G32 gnd 0.04fF
+C215 gb2 G32 0.20fF
+C216 vdd b0 0.68fF
+C217 a3 p3_n3 0.21fF
+C218 c4 gnd 0.09fF
+C219 p3 gnd 0.09fF
+C220 bb0 ab0 0.14fF
+C221 vdd p3_n3 0.45fF
+C222 T10 gnd 0.28fF
+C223 gb1 G10 0.34fF
+C224 p0 s0/a_14_20# 0.00fF
+C225 ab1 p1_n3 0.10fF
+C226 c3 vdd 1.07fF
+C227 T10 gb0 0.02fF
+C228 s1/a_41_44# gb0 0.01fF
+C229 g2 tb3 0.12fF
+C230 b3 gnd 0.03fF
+C231 c2b_n2 c0 0.04fF
+C232 G30b gnd 0.13fF
+C233 G32 gb3 0.23fF
+C234 T20b vdd 0.55fF
+C235 c2b/a_41_16# c2b 0.01fF
+C236 G20b_n2 tb2 0.11fF
+C237 b2 gb2 0.20fF
+C238 tb0/a_14_44# tb0 0.01fF
+C239 T32 gnd 0.13fF
+C240 t2 c0b 0.00fF
+C241 c2b p2 0.24fF
+C242 vdd c2b 1.00fF
+C243 c0b G32 0.24fF
+C244 vdd g2 0.56fF
+C245 p0 a0 0.09fF
+C246 tb1 c0 0.07fF
+C247 G20b vdd 0.55fF
+C248 tb0 tb1 0.06fF
+C249 c4 c0b 0.20fF
+C250 tb2 G32/a_14_44# 0.00fF
+C251 c0b p3 0.47fF
+C252 pb0 c0 0.54fF
+C253 pb2 G10 0.00fF
+C254 pb1 a1 0.01fF
+C255 b3 gb3 0.31fF
+C256 vdd a0 0.46fF
+C257 p1/a_14_24# p1_n3 0.00fF
+C258 T10 c0b 0.01fF
+C259 vdd s3 0.09fF
+C260 s1/a_41_44# c0b 0.00fF
+C261 T20b c3 0.12fF
+C262 pb1 vdd 0.45fF
+C263 b3 gb3/a_14_24# 0.00fF
+C264 pb3 s3/a_41_44# 0.01fF
+C265 p2_n3 b2 0.36fF
+C266 b1 tb1_n1 0.23fF
+C267 a2 tb2 0.25fF
+C268 c4_n1 G10 0.12fF
+C269 G30b c0b 0.00fF
+C270 T32/a_14_44# tb2 0.01fF
+C271 gb0 gb0/a_14_20# 0.01fF
+C272 G30b_n2 vdd 0.29fF
+C273 b0 a0 0.15fF
+C274 p1 gb1 0.10fF
+C275 b2 bb2 0.00fF
+C276 G20b c3 0.11fF
+C277 tb3/a_14_44# tb3 0.01fF
+C278 c0 gb1 0.06fF
+C279 ab2 vdd 0.16fF
+C280 a3 tb3/a_14_44# 0.02fF
+C281 c2b/a_41_16# G10 0.01fF
+C282 G20b T20b 0.01fF
+C283 c3/a_14_44# pb3 0.01fF
+C284 c2b g2 0.19fF
+C285 c3 s3 0.23fF
+C286 vdd G10 0.84fF
+C287 G20b g2 0.10fF
+C288 p1_n3 pb2 0.21fF
+C289 t2 G20b_n2 0.28fF
+C290 c1_n1 vdd 0.56fF
+C291 a2 tb2/a_14_44# 0.00fF
+C292 vdd bb3 0.46fF
+C293 a2 gb2/a_14_16# 0.01fF
+C294 bb1 ab1 0.14fF
+C295 G30b G30b/a_41_24# 0.01fF
+C296 T10 c2b_n2 0.19fF
+C297 c0 pb2 0.20fF
+C298 gb2 G32_n1 0.13fF
+C299 G32 G32/a_14_44# 0.02fF
+C300 G30b/a_41_24# T32 0.01fF
+C301 G30b_n2 g2 0.14fF
+C302 T10 tb1 0.31fF
+C303 a1 p1_n3 0.11fF
+C304 bb3 p3_n3 0.14fF
+C305 T30b c0b 0.00fF
+C306 vdd ab0 0.16fF
+C307 p1 s1 0.01fF
+C308 b1 tb1 0.22fF
+C309 gb3 G32_n1 0.12fF
+C310 vdd p1_n3 0.38fF
+C311 tb2 tb3 0.12fF
+C312 T10_n1 c0 0.14fF
+C313 p1 s1/a_14_20# 0.01fF
+C314 s1 c0 0.02fF
+C315 p0 c0 0.28fF
+C316 p1 a1 0.01fF
+C317 c1 gnd 0.28fF
+C318 c2b G10 0.18fF
+C319 g2 G10 0.00fF
+C320 vdd pb3 0.71fF
+C321 gb0 c1 0.12fF
+C322 T10_n1 tb0 0.19fF
+C323 G20b G10 0.31fF
+C324 p1 vdd 0.48fF
+C325 b0 ab0 0.00fF
+C326 vdd c0 1.05fF
+C327 vdd tb2 0.94fF
+C328 vdd tb0 0.80fF
+C329 b2 a2 0.16fF
+C330 p2 s2/a_41_44# 0.01fF
+C331 gb0 gnd 0.16fF
+C332 gb2 gnd 0.17fF
+C333 T32 T32/a_14_44# 0.01fF
+C334 c3/a_14_44# p3 0.02fF
+C335 b1 gb1 0.19fF
+C336 t2 T20b/a_14_16# 0.01fF
+C337 pb3 p3_n3 0.18fF
+C338 G30b_n2 G10 0.00fF
+C339 c3 pb3 0.33fF
+C340 tb0 b0 0.20fF
+C341 p0_n3 gnd 0.08fF
+C342 c1_n1 c1/a_14_44# 0.02fF
+C343 c1 c0b 0.20fF
+C344 T20b pb3 0.00fF
+C345 c4/a_14_44# g2 0.02fF
+C346 c3_n1 c0b 0.11fF
+C347 T10 T20b/a_14_16# 0.00fF
+C348 gb3 gnd 0.17fF
+C349 T10 pb2 0.00fF
+C350 ab0 a0 0.00fF
+C351 p2_n3 gnd 0.08fF
+C352 c2b c0 0.20fF
+C353 tb1_n1 gnd 0.01fF
+C354 G32 tb3 0.55fF
+C355 tb2 g2 0.61fF
+C356 c4_n1 c4 0.20fF
+C357 gb0 c0b 0.06fF
+C358 c0b gb2 0.06fF
+C359 G20b tb2 0.02fF
+C360 T10 c4_n1 0.12fF
+C361 c2b s2/a_41_44# 0.00fF
+C362 t2 vdd 0.42fF
+C363 gb0 G10/a_14_44# 0.02fF
+C364 vdd G32 0.76fF
+C365 p1 pb1 0.26fF
+C366 a3 p3 0.01fF
+C367 vdd bb1 0.46fF
+C368 pb1 c0 0.06fF
+C369 tb0 a0 0.25fF
+C370 G30b c4_n1 0.28fF
+C371 gb0 G10_n1 0.00fF
+C372 b3 tb3 0.37fF
+C373 c0 s0/a_41_44# 0.02fF
+C374 c4 vdd 0.45fF
+C375 T10 c2b/a_41_16# 0.00fF
+C376 gb3/a_14_24# gb3 0.01fF
+C377 vdd p3 0.78fF
+C378 c0b gb3 0.06fF
+C379 c1/a_14_44# c0 0.01fF
+C380 a3 b3 0.16fF
+C381 G30b_n2 tb2 0.12fF
+C382 a1 b1 0.57fF
+C383 T32 tb3 0.10fF
+C384 T10 vdd 0.55fF
+C385 tb0 c1/a_14_44# 0.00fF
+C386 b3 vdd 0.57fF
+C387 b1 vdd 0.85fF
+C388 b2 p2 0.22fF
+C389 b2 vdd 0.68fF
+C390 p2_n3 bb2 0.10fF
+C391 G30b vdd 0.55fF
+C392 p0/a_14_24# a0 0.01fF
+C393 c1 tb1 0.45fF
+C394 G20b/a_41_12# G20b 0.01fF
+C395 c0b G10/a_14_44# 0.02fF
+C396 c2b_n2 gnd 0.23fF
+C397 vdd T32 0.50fF
+C398 c0 G10 0.03fF
+C399 tb2 G10 0.00fF
+C400 p3 p3_n3 0.01fF
+C401 t2 T20b 0.10fF
+C402 c1_n1 c0 0.28fF
+C403 G20b_n2 gnd 0.08fF
+C404 c3 p3 0.35fF
+C405 c1_n1 tb0 0.11fF
+C406 g2 G32 0.26fF
+C407 T20b p3 0.00fF
+C408 b3 p3_n3 0.10fF
+C409 tb1 gnd 0.07fF
+C410 t2 G20b 0.40fF
+C411 gb0 tb1 0.07fF
+C412 T10 T20b 0.19fF
+C413 bb0 p0_n3 0.10fF
+C414 c4 g2 0.02fF
+C415 pb0 gnd 0.05fF
+C416 G20b c4 0.13fF
+C417 gb2 G32/a_14_44# 0.00fF
+C418 c1 gb1 0.06fF
+C419 T10 c2b 0.18fF
+C420 T10 g2 0.00fF
+C421 c4_n1 T30b 0.48fF
+C422 G20b T10 0.06fF
+C423 p1 p1_n3 0.09fF
+C424 a2 gnd 0.04fF
+C425 G30b g2 0.01fF
+C426 G20b/a_41_12# G10 0.01fF
+C427 p3 s3 0.01fF
+C428 G20b_n2 c0b 0.01fF
+C429 G30b_n2 G32 0.15fF
+C430 c4/a_14_44# tb2 0.02fF
+C431 a2 gb2 0.25fF
+C432 T32 g2 0.02fF
+C433 gb1 gnd 0.10fF
+C434 tb3 G32_n1 0.09fF
+C435 c3/a_14_44# c3_n1 0.02fF
+C436 p1 c0 0.06fF
+C437 bb2 p2/a_68_24# 0.00fF
+C438 pb1 s1/a_41_44# 0.01fF
+C439 tb1_n1 tb1 0.09fF
+C440 gb0 gb1 0.06fF
+C441 c0b tb1 0.07fF
+C442 G30b_n2 p3 0.02fF
+C443 T30b vdd 0.48fF
+C444 pb0 s0 0.02fF
+C445 p1/a_68_24# p1_n3 0.00fF
+C446 tb0 c0 0.07fF
+C447 tb1 G10/a_14_44# 0.00fF
+C448 vdd G32_n1 0.46fF
+C449 G30b Gnd 0.45fF
+C450 G30b_n2 Gnd 0.12fF
+C451 c4 Gnd 0.24fF
+C452 c4_n1 Gnd 0.23fF
+C453 T20b Gnd 0.23fF
+C454 c3 Gnd 0.48fF
+C455 c3_n1 Gnd 0.10fF
+C456 b3 Gnd 0.57fF
+C457 a3 Gnd 0.35fF
+C458 c1 Gnd 0.35fF
+C459 c1_n1 Gnd 0.11fF
+C460 gb0 Gnd 0.46fF
+C461 c0b Gnd 0.36fF
+C462 tb0 Gnd 0.44fF
+C463 g2 Gnd 0.18fF
+C464 gb2 Gnd 0.38fF
+C465 tb1_n1 Gnd 0.17fF
+C466 b1 Gnd 0.51fF
+C467 a1 Gnd 0.42fF
+C468 c2b Gnd 0.68fF
+C469 c2b_n2 Gnd 0.16fF
+C470 G10 Gnd 0.64fF
+C471 G10_n1 Gnd 0.13fF
+C472 gb1 Gnd 0.44fF
+C473 G32 Gnd 0.29fF
+C474 G32_n1 Gnd 0.19fF
+C475 gb3 Gnd 0.36fF
+C476 tb3 Gnd 0.46fF
+C477 p3_n3 Gnd 0.17fF
+C478 ab3 Gnd 0.13fF
+C479 bb3 Gnd 0.19fF
+C480 b2 Gnd 0.37fF
+C481 p2_n3 Gnd 0.17fF
+C482 ab2 Gnd 0.13fF
+C483 bb2 Gnd 0.25fF
+C484 a2 Gnd 0.45fF
+C485 G20b Gnd 0.46fF
+C486 G20b_n2 Gnd 0.12fF
+C487 t2 Gnd 0.40fF
+C488 T10 Gnd 0.54fF
+C489 T10_n1 Gnd 0.12fF
+C490 tb1 Gnd 0.51fF
+C491 p1_n3 Gnd 0.25fF
+C492 ab1 Gnd 0.13fF
+C493 bb1 Gnd 0.19fF
+C494 T32 Gnd 0.50fF
+C495 tb2 Gnd 0.35fF
+C496 b0 Gnd 0.43fF
+C497 p0_n3 Gnd 0.15fF
+C498 bb0 Gnd 0.25fF
+C499 a0 Gnd 0.50fF
+C500 s3 Gnd 0.06fF
+C501 pb3 Gnd 0.17fF
+C502 p3 Gnd 0.39fF
+C503 s2 Gnd 0.06fF
+C504 p2 Gnd 0.42fF
+C505 pb2 Gnd 0.17fF
+C506 s1 Gnd 0.06fF
+C507 pb1 Gnd 0.23fF
+C508 p1 Gnd 0.42fF
+C509 gnd Gnd 10.83fF
+C510 s0 Gnd 0.06fF
+C511 c0 Gnd 0.44fF
+C512 pb0 Gnd 0.23fF
+C513 p0 Gnd 0.44fF
+C514 vdd Gnd 34.58fF
+C515 T30b Gnd 0.30fF
+.ends

@@ -1,0 +1,420 @@
+magic
+tech scmos
+timestamp 1796143324
+<< checkpaint >>
+rect -73 199 557 294
+rect -73 -29 565 199
+rect -67 -67 565 -29
+<< nwell >>
+rect -6 165 490 227
+rect -6 38 490 100
+<< psubstratepcontact >>
+rect 2 0 6 4
+rect 92 0 96 4
+rect 173 0 177 4
+rect 227 0 231 4
+rect 236 0 240 4
+rect 317 0 321 4
+rect 353 0 357 4
+rect 434 0 438 4
+<< nsubstratencontact >>
+rect 2 90 6 94
+rect 92 90 96 94
+rect 173 90 177 94
+rect 227 90 231 94
+rect 236 90 240 94
+rect 317 90 321 94
+rect 353 90 357 94
+rect 434 90 438 94
+<< metal1 >>
+rect 0 217 476 221
+rect 299 163 303 167
+rect 0 127 490 131
+rect 0 90 2 94
+rect 6 90 92 94
+rect 96 90 173 94
+rect 177 90 227 94
+rect 231 90 236 94
+rect 240 90 317 94
+rect 321 90 353 94
+rect 357 90 434 94
+rect 438 90 476 94
+rect 155 36 159 40
+rect 299 36 303 40
+rect 0 0 2 4
+rect 6 0 92 4
+rect 96 0 173 4
+rect 177 0 227 4
+rect 231 0 236 4
+rect 240 0 317 4
+rect 321 0 353 4
+rect 357 0 434 4
+rect 438 0 490 4
+<< m2contact >>
+rect 476 217 484 222
+rect 490 127 498 132
+rect 476 90 484 95
+rect 490 0 498 5
+<< metal2 >>
+rect 476 95 484 217
+rect 490 5 498 127
+<< metal3 >>
+rect 3 169 6 178
+rect 12 119 15 174
+rect 21 160 24 174
+rect 30 169 33 186
+rect 39 160 42 174
+rect 48 169 51 178
+rect 57 119 60 174
+rect 66 160 69 174
+rect 75 169 78 178
+rect 84 160 87 174
+rect 93 152 96 174
+rect 102 169 105 186
+rect 111 152 114 174
+rect 120 169 123 178
+rect 129 169 132 178
+rect 138 152 141 174
+rect 147 169 150 178
+rect 156 119 159 174
+rect 165 152 168 174
+rect 174 169 177 178
+rect 183 119 186 174
+rect 192 169 195 178
+rect 3 56 6 114
+rect 21 33 24 47
+rect 30 42 33 59
+rect 39 42 42 51
+rect 48 25 51 47
+rect 57 42 60 51
+rect 66 42 69 59
+rect 93 56 96 114
+rect 75 33 78 47
+rect 102 42 105 59
+rect 111 33 114 47
+rect 120 33 123 47
+rect 129 42 132 51
+rect 138 33 141 47
+rect 147 42 150 59
+rect 174 56 177 114
+rect 201 111 204 174
+rect 210 152 213 174
+rect 228 111 231 174
+rect 237 160 240 174
+rect 165 33 168 47
+rect 183 42 186 59
+rect 192 42 195 67
+rect 228 64 231 106
+rect 201 42 204 59
+rect 210 17 213 47
+rect 237 33 240 114
+rect 246 111 249 174
+rect 255 160 258 174
+rect 264 169 267 178
+rect 273 119 276 174
+rect 282 160 285 174
+rect 291 169 294 178
+rect 309 169 312 178
+rect 318 111 321 174
+rect 327 160 330 174
+rect 345 119 348 174
+rect 354 169 357 178
+rect 246 42 249 59
+rect 255 17 258 47
+rect 264 42 267 51
+rect 273 17 276 47
+rect 282 42 285 51
+rect 291 42 294 59
+rect 309 42 312 51
+rect 318 25 321 106
+rect 354 64 357 114
+rect 363 111 366 174
+rect 372 169 375 178
+rect 381 160 384 174
+rect 390 169 393 178
+rect 399 169 402 178
+rect 408 169 411 186
+rect 417 169 420 178
+rect 426 160 429 174
+rect 435 119 438 174
+rect 444 169 447 178
+rect 327 42 330 51
+rect 336 17 339 47
+rect 363 25 366 47
+rect 372 42 375 51
+rect 381 42 384 51
+rect 390 25 393 47
+rect 399 33 402 47
+rect 408 25 411 47
+rect 417 42 420 59
+rect 426 42 429 51
+rect 435 25 438 114
+rect 444 42 447 59
+rect 453 42 456 67
+<< m4contact >>
+rect 29 186 34 191
+rect 101 186 106 191
+rect 407 186 412 191
+rect 2 178 7 183
+rect 47 178 52 183
+rect 74 178 79 183
+rect 20 155 25 160
+rect 38 155 43 160
+rect 65 155 70 160
+rect 83 155 88 160
+rect 119 178 124 183
+rect 128 178 133 183
+rect 146 178 151 183
+rect 173 178 178 183
+rect 191 178 196 183
+rect 263 178 268 183
+rect 290 178 295 183
+rect 308 178 313 183
+rect 353 178 358 183
+rect 371 178 376 183
+rect 389 178 394 183
+rect 398 178 403 183
+rect 92 147 97 152
+rect 110 147 115 152
+rect 137 147 142 152
+rect 164 147 169 152
+rect 2 114 7 119
+rect 11 114 16 119
+rect 56 114 61 119
+rect 92 114 97 119
+rect 155 114 160 119
+rect 173 114 178 119
+rect 182 114 187 119
+rect 29 59 34 64
+rect 65 59 70 64
+rect 2 51 7 56
+rect 38 51 43 56
+rect 56 51 61 56
+rect 20 28 25 33
+rect 101 59 106 64
+rect 146 59 151 64
+rect 92 51 97 56
+rect 128 51 133 56
+rect 209 147 214 152
+rect 236 155 241 160
+rect 236 114 241 119
+rect 200 106 205 111
+rect 227 106 232 111
+rect 191 67 196 72
+rect 182 59 187 64
+rect 173 51 178 56
+rect 200 59 205 64
+rect 227 59 232 64
+rect 74 28 79 33
+rect 110 28 115 33
+rect 119 28 124 33
+rect 137 28 142 33
+rect 164 28 169 33
+rect 47 20 52 25
+rect 254 155 259 160
+rect 281 155 286 160
+rect 272 114 277 119
+rect 326 155 331 160
+rect 344 114 349 119
+rect 353 114 358 119
+rect 245 106 250 111
+rect 317 106 322 111
+rect 245 59 250 64
+rect 290 59 295 64
+rect 263 51 268 56
+rect 281 51 286 56
+rect 236 28 241 33
+rect 308 51 313 56
+rect 416 178 421 183
+rect 443 178 448 183
+rect 380 155 385 160
+rect 425 155 430 160
+rect 434 114 439 119
+rect 362 106 367 111
+rect 353 59 358 64
+rect 416 59 421 64
+rect 326 51 331 56
+rect 371 51 376 56
+rect 380 51 385 56
+rect 317 20 322 25
+rect 398 28 403 33
+rect 425 51 430 56
+rect 452 67 457 72
+rect 443 59 448 64
+rect 362 20 367 25
+rect 389 20 394 25
+rect 407 20 412 25
+rect 434 20 439 25
+rect 209 12 214 17
+rect 254 12 259 17
+rect 272 12 277 17
+rect 335 12 340 17
+<< metal4 >>
+rect 34 187 101 190
+rect 106 187 407 190
+rect 7 179 47 182
+rect 79 179 119 182
+rect 133 179 146 182
+rect 151 179 173 182
+rect 178 179 191 182
+rect 268 179 290 182
+rect 295 179 308 182
+rect 358 179 371 182
+rect 376 179 389 182
+rect 403 179 416 182
+rect 421 179 443 182
+rect 25 156 38 159
+rect 43 156 65 159
+rect 88 156 236 159
+rect 241 156 254 159
+rect 286 156 326 159
+rect 385 156 425 159
+rect 97 148 110 151
+rect 115 148 137 151
+rect 169 148 209 151
+rect 7 115 11 118
+rect 61 115 92 118
+rect 160 115 173 118
+rect 187 115 236 118
+rect 241 115 272 118
+rect 349 115 353 118
+rect 205 107 227 110
+rect 250 107 317 110
+rect 322 107 362 110
+rect 196 68 452 71
+rect 34 60 65 63
+rect 106 60 146 63
+rect 187 60 200 63
+rect 205 60 227 63
+rect 250 60 290 63
+rect 358 60 416 63
+rect 421 60 443 63
+rect 7 52 38 55
+rect 43 52 56 55
+rect 97 52 128 55
+rect 178 52 263 55
+rect 268 52 281 55
+rect 286 52 308 55
+rect 331 52 371 55
+rect 385 52 425 55
+rect 25 29 74 32
+rect 79 29 110 32
+rect 124 29 137 32
+rect 142 29 164 32
+rect 169 29 236 32
+rect 241 29 398 32
+rect 52 21 317 24
+rect 367 21 389 24
+rect 394 21 407 24
+rect 412 21 434 24
+rect 214 13 254 16
+rect 277 13 335 16
+use NOR2_X3  T10
+timestamp 1796143324
+transform 1 0 9 0 1 0
+box 0 0 81 100
+use OAI21_X2_5  G10
+timestamp 1796143324
+transform 1 0 99 0 1 0
+box 0 0 72 100
+use NOR2  T32
+timestamp 1796143324
+transform 1 0 180 0 1 0
+box 0 0 45 100
+use OAI21  G32
+timestamp 1796143324
+transform 1 0 243 0 1 0
+box 0 0 72 100
+use INV1_X2  g2
+timestamp 1796143324
+transform 1 0 324 0 1 0
+box 0 0 27 100
+use AOI21_X2_5  G20b
+timestamp 1796143324
+transform 1 0 360 0 1 0
+box 0 0 72 100
+use INV1_X2  t2
+timestamp 1796143324
+transform 1 0 441 0 1 0
+box 0 0 27 100
+use OAI21  c1
+timestamp 1796143324
+transform 1 0 0 0 1 127
+box 0 0 72 100
+use OAI21_X1_5  c4
+timestamp 1796143324
+transform 1 0 72 0 1 127
+box 0 0 72 100
+use AOI21  G30b
+timestamp 1796143324
+transform 1 0 144 0 1 127
+box 0 0 72 100
+use AOI21_X2  c2b
+timestamp 1796143324
+transform 1 0 261 0 1 127
+box 0 0 72 100
+use NAND2  T30b
+timestamp 1796143324
+transform 1 0 216 0 1 127
+box 0 0 45 100
+use OAI21_X2_5  c3
+timestamp 1796143324
+transform 1 0 378 0 1 127
+box 0 0 72 100
+use NAND2_X2  T20b
+timestamp 1796143324
+transform 1 0 333 0 1 127
+box 0 0 45 100
+<< labels >>
+rlabel metal1 299 163 303 167 0 c0
+port 1 nsew
+rlabel metal4 29 187 34 190 0 c0b
+port 2 nsew
+rlabel metal4 20 156 25 159 0 c1
+port 3 nsew
+rlabel metal4 263 179 268 182 0 c2b
+port 4 nsew
+rlabel metal4 398 179 403 182 0 c3
+port 5 nsew
+rlabel metal4 92 148 97 151 0 c4
+port 6 nsew
+rlabel metal4 92 52 97 55 0 gb0
+port 7 nsew
+rlabel metal1 155 36 159 40 0 gb1
+port 8 nsew
+rlabel metal4 272 13 277 16 0 gb2
+port 9 nsew
+rlabel metal1 299 36 303 40 0 gb3
+port 10 nsew
+rlabel metal4 2 52 7 55 0 tb0
+port 11 nsew
+rlabel metal4 20 29 25 32 0 tb1
+port 12 nsew
+rlabel metal4 191 68 196 71 0 tb2
+port 13 nsew
+rlabel metal4 209 13 214 16 0 tb3
+port 14 nsew
+rlabel m2contact 476 90 484 94 0 vdd
+port 15 nsew
+rlabel m2contact 490 0 498 4 0 gnd
+port 16 nsew
+rlabel metal4 119 29 124 32 0 G10
+rlabel metal4 101 60 106 63 0 G10_n1
+rlabel metal4 362 21 367 24 0 G20b
+rlabel metal4 380 52 385 55 0 G20b_n2
+rlabel metal4 128 179 133 182 0 G30b
+rlabel metal4 164 148 169 151 0 G30b_n2
+rlabel metal4 173 52 178 55 0 G32
+rlabel metal4 245 60 250 63 0 G32_n1
+rlabel metal4 47 21 52 24 0 T10
+rlabel metal4 29 60 34 63 0 T10_n1
+rlabel metal4 353 179 358 182 0 T20b
+rlabel metal4 83 156 88 159 0 T30b
+rlabel metal4 182 60 187 63 0 T32
+rlabel metal4 2 179 7 182 0 c1_n1
+rlabel metal4 281 156 286 159 0 c2b_n2
+rlabel metal4 380 156 385 159 0 c3_n1
+rlabel metal4 74 179 79 182 0 c4_n1
+rlabel metal4 326 52 331 55 0 g2
+rlabel metal4 353 60 358 63 0 t2
+<< end >>

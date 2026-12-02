@@ -1,0 +1,128 @@
+magic
+tech scmos
+timestamp 1796143324
+<< checkpaint >>
+rect -73 72 350 167
+rect -73 -29 358 72
+rect -67 -67 358 -29
+<< nwell >>
+rect -6 38 283 100
+<< metal1 >>
+rect 0 90 269 94
+rect 11 36 15 40
+rect 29 36 33 40
+rect 47 36 51 40
+rect 74 36 78 40
+rect 92 36 96 40
+rect 110 36 114 40
+rect 137 36 141 40
+rect 155 36 159 40
+rect 173 36 177 40
+rect 200 36 204 40
+rect 218 36 222 40
+rect 236 36 240 40
+rect 0 0 283 4
+<< m2contact >>
+rect 269 90 277 95
+rect 283 0 291 5
+<< metal3 >>
+rect 3 42 6 51
+rect 21 42 24 51
+rect 39 42 42 51
+rect 57 42 60 51
+rect 66 42 69 51
+rect 84 42 87 51
+rect 102 42 105 51
+rect 120 42 123 51
+rect 129 42 132 51
+rect 147 42 150 51
+rect 165 42 168 51
+rect 183 42 186 51
+rect 192 42 195 51
+rect 210 42 213 51
+rect 228 42 231 51
+rect 246 42 249 51
+<< m4contact >>
+rect 2 51 7 56
+rect 20 51 25 56
+rect 38 51 43 56
+rect 56 51 61 56
+rect 65 51 70 56
+rect 83 51 88 56
+rect 101 51 106 56
+rect 119 51 124 56
+rect 128 51 133 56
+rect 146 51 151 56
+rect 164 51 169 56
+rect 182 51 187 56
+rect 191 51 196 56
+rect 209 51 214 56
+rect 227 51 232 56
+rect 245 51 250 56
+<< metal4 >>
+rect 7 52 20 55
+rect 25 52 38 55
+rect 43 52 56 55
+rect 70 52 83 55
+rect 88 52 101 55
+rect 106 52 119 55
+rect 133 52 146 55
+rect 151 52 164 55
+rect 169 52 182 55
+rect 196 52 209 55
+rect 214 52 227 55
+rect 232 52 245 55
+use TGX6_X2  s3
+timestamp 1796143324
+transform 1 0 189 0 1 0
+box 0 0 63 100
+use TGX6  s2
+timestamp 1796143324
+transform 1 0 126 0 1 0
+box 0 0 63 100
+use TGX6_X1_5  s1
+timestamp 1796143324
+transform 1 0 63 0 1 0
+box 0 0 63 100
+use TGX6_X1_5  s0
+timestamp 1796143324
+transform 1 0 0 0 1 0
+box 0 0 63 100
+<< labels >>
+rlabel metal4 2 52 7 55 0 c0
+port 1 nsew
+rlabel metal4 65 52 70 55 0 c1
+port 2 nsew
+rlabel metal4 128 52 133 55 0 c2b
+port 3 nsew
+rlabel metal4 191 52 196 55 0 c3
+port 4 nsew
+rlabel metal1 11 36 15 40 0 p0
+port 5 nsew
+rlabel metal1 74 36 78 40 0 p1
+port 6 nsew
+rlabel metal1 173 36 177 40 0 p2
+port 7 nsew
+rlabel metal1 200 36 204 40 0 p3
+port 8 nsew
+rlabel metal1 47 36 51 40 0 pb0
+port 9 nsew
+rlabel metal1 110 36 114 40 0 pb1
+port 10 nsew
+rlabel metal1 137 36 141 40 0 pb2
+port 11 nsew
+rlabel metal1 236 36 240 40 0 pb3
+port 12 nsew
+rlabel metal1 29 36 33 40 0 s0
+port 13 nsew
+rlabel metal1 92 36 96 40 0 s1
+port 14 nsew
+rlabel metal1 155 36 159 40 0 s2
+port 15 nsew
+rlabel metal1 218 36 222 40 0 s3
+port 16 nsew
+rlabel m2contact 269 90 277 94 0 vdd
+port 17 nsew
+rlabel m2contact 283 0 291 4 0 gnd
+port 18 nsew
+<< end >>

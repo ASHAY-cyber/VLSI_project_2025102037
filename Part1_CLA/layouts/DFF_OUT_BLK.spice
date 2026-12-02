@@ -1,0 +1,81 @@
+.option scale=0.09u
+.subckt DFF_OUT_BLK D CLK Q QB vdd gnd
+M1000 FF_Z FF_Y vdd vdd pfet w=35 l=2
++  ad=665 pd=108 as=1014 ps=286
+M1001 FF/a_158_44# CLK vdd vdd pfet w=16 l=2
++  ad=112 pd=46 as=0 ps=0
+M1002 FF/a_14_18# FF_Y gnd Gnd nfet w=14 l=2
++  ad=98 pd=42 as=604 ps=228
+M1003 FF/a_95_24# FF_X FF_Y Gnd nfet w=8 l=2
++  ad=56 pd=30 as=80 ps=36
+M1004 gnd FF_Z FF_zb Gnd nfet w=4 l=2
++  ad=0 pd=0 as=40 ps=28
+M1005 vdd FF_Z Q vdd pfet w=24 l=2
++  ad=0 pd=0 as=240 ps=68
+M1006 FF_X D gnd Gnd nfet w=4 l=2
++  ad=40 pd=28 as=0 ps=0
+M1007 FF_zb FF_Z vdd vdd pfet w=8 l=2
++  ad=80 pd=36 as=0 ps=0
+M1008 QB FF_zb vdd vdd pfet w=24 l=2
++  ad=240 pd=68 as=0 ps=0
+M1009 gnd FF_Z Q Gnd nfet w=12 l=2
++  ad=0 pd=0 as=120 ps=44
+M1010 gnd CLK FF/a_95_24# Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1011 vdd CLK FF_Y vdd pfet w=4 l=2
++  ad=0 pd=0 as=76 ps=46
+M1012 FF_X D FF/a_158_44# vdd pfet w=16 l=2
++  ad=160 pd=52 as=0 ps=0
+M1013 FF_Z CLK FF/a_14_18# Gnd nfet w=14 l=2
++  ad=140 pd=48 as=0 ps=0
+M1014 QB FF_zb gnd Gnd nfet w=12 l=2
++  ad=120 pd=44 as=0 ps=0
+M1015 gnd FF_X gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+C0 FF_X FF/a_158_44# 0.01fF
+C1 QB FF_Z 0.01fF
+C2 QB vdd 0.12fF
+C3 FF_X CLK 0.15fF
+C4 FF/a_14_18# CLK 0.00fF
+C5 gnd CLK 0.13fF
+C6 vdd D 0.15fF
+C7 FF/a_95_24# CLK 0.01fF
+C8 FF_Y CLK 0.16fF
+C9 FF_Y FF_X 0.12fF
+C10 FF_zb CLK 0.25fF
+C11 Q CLK 0.01fF
+C12 FF_zb FF_X 0.01fF
+C13 gnd FF_zb 0.06fF
+C14 FF_Z CLK 0.24fF
+C15 vdd CLK 0.42fF
+C16 FF_X FF_Z 0.35fF
+C17 vdd FF_X 0.60fF
+C18 gnd FF_Z 0.04fF
+C19 QB CLK 0.01fF
+C20 FF/a_95_24# FF_zb 0.00fF
+C21 FF_zb FF_Y 0.01fF
+C22 Q FF_Y 0.01fF
+C23 FF_Y FF_Z 0.24fF
+C24 FF/a_158_44# D 0.00fF
+C25 FF_Y vdd 0.31fF
+C26 FF_zb FF_Z 0.19fF
+C27 FF_zb vdd 0.34fF
+C28 Q FF_Z 0.39fF
+C29 QB FF_Y 0.26fF
+C30 Q vdd 0.11fF
+C31 CLK D 0.14fF
+C32 vdd FF_Z 0.88fF
+C33 FF_X D 0.10fF
+C34 QB FF_zb 0.11fF
+C35 FF/a_158_44# CLK 0.00fF
+C36 vdd Gnd 11.96fF
+C37 gnd Gnd 0.64fF
+C38 FF_X Gnd 0.12fF
+C39 CLK Gnd 0.16fF
+C40 D Gnd 0.13fF
+C41 QB Gnd 0.07fF
+C42 Q Gnd 0.07fF
+C43 FF_zb Gnd 0.28fF
+C44 FF_Z Gnd 0.38fF
+C45 FF_Y Gnd 0.18fF
+.ends

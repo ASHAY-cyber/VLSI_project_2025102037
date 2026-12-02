@@ -1,0 +1,70 @@
+.option scale=0.09u
+.subckt DFF_IN_BLK D CLK Q QB vdd gnd
+M1000 vdd FF_zb QB vdd pfet w=36 l=2
++  ad=1176 pd=304 as=360 ps=92
+M1001 FF/a_158_44# D vdd vdd pfet w=16 l=2
++  ad=112 pd=46 as=0 ps=0
+M1002 FF_Y FF_X FF/a_86_24# Gnd nfet w=8 l=2
++  ad=80 pd=36 as=56 ps=30
+M1003 Q FF_Z vdd vdd pfet w=36 l=2
++  ad=360 pd=92 as=0 ps=0
+M1004 gnd FF_zb QB Gnd nfet w=18 l=2
++  ad=578 pd=206 as=180 ps=56
+M1005 vdd FF_Y FF_Z vdd pfet w=30 l=2
++  ad=0 pd=0 as=570 ps=98
+M1006 Q FF_Z gnd Gnd nfet w=18 l=2
++  ad=180 pd=56 as=0 ps=0
+M1007 FF/a_86_24# CLK gnd Gnd nfet w=8 l=2
++  ad=0 pd=0 as=0 ps=0
+M1008 gnd FF_Y FF/a_122_20# Gnd nfet w=12 l=2
++  ad=0 pd=0 as=84 ps=38
+M1009 FF_Y CLK vdd vdd pfet w=4 l=2
++  ad=76 pd=46 as=0 ps=0
+M1010 FF_X CLK FF/a_158_44# vdd pfet w=16 l=2
++  ad=160 pd=52 as=0 ps=0
+M1011 FF_X D gnd Gnd nfet w=4 l=2
++  ad=76 pd=46 as=0 ps=0
+M1012 vdd FF_Z FF_zb vdd pfet w=10 l=2
++  ad=0 pd=0 as=100 ps=40
+M1013 gnd FF_Z FF_zb Gnd nfet w=5 l=2
++  ad=0 pd=0 as=50 ps=30
+M1014 FF/a_122_20# CLK FF_Z Gnd nfet w=12 l=2
++  ad=0 pd=0 as=120 ps=44
+C0 FF_X D 0.00fF
+C1 vdd FF_zb 0.30fF
+C2 FF_Z CLK 0.13fF
+C3 FF_X FF/a_158_44# 0.00fF
+C4 FF_Z FF/a_86_24# 0.00fF
+C5 FF_Z vdd 0.42fF
+C6 vdd CLK 0.48fF
+C7 Q FF_zb 0.27fF
+C8 FF_Y FF_X 0.10fF
+C9 FF_Y gnd 0.01fF
+C10 D CLK 0.14fF
+C11 FF_Z Q 0.11fF
+C12 FF/a_158_44# CLK 0.01fF
+C13 vdd D 0.16fF
+C14 FF_Z FF_X 0.02fF
+C15 FF_Z gnd 0.02fF
+C16 Q vdd 0.12fF
+C17 FF_Y FF/a_122_20# 0.01fF
+C18 QB FF_zb 0.10fF
+C19 FF_X CLK 0.46fF
+C20 vdd FF_X 0.31fF
+C21 FF_Y FF_Z 0.38fF
+C22 D FF/a_158_44# 0.00fF
+C23 FF_Y CLK 0.15fF
+C24 FF_Z FF_zb 0.11fF
+C25 vdd QB 0.11fF
+C26 FF_Y vdd 0.27fF
+C27 vdd Gnd 11.96fF
+C28 gnd Gnd 0.72fF
+C29 FF_X Gnd 0.00fF
+C30 D Gnd 0.13fF
+C31 FF_Y Gnd 0.02fF
+C32 CLK Gnd 0.32fF
+C33 Q Gnd 0.07fF
+C34 QB Gnd 0.07fF
+C35 FF_Z Gnd 0.40fF
+C36 FF_zb Gnd 0.18fF
+.ends

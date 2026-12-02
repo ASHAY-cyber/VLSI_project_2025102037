@@ -1,0 +1,74 @@
+magic
+tech scmos
+timestamp 1796143324
+<< checkpaint >>
+rect -73 72 278 167
+rect -73 -29 286 72
+rect -67 -67 286 -29
+<< nwell >>
+rect -6 38 211 100
+<< metal1 >>
+rect 0 90 197 94
+rect 2 36 6 40
+rect 38 36 42 40
+rect 155 36 159 40
+rect 0 0 211 4
+<< m2contact >>
+rect 197 90 205 95
+rect 211 0 219 5
+<< metal3 >>
+rect 12 42 15 51
+rect 30 33 33 47
+rect 48 42 51 51
+rect 57 33 60 47
+rect 84 42 87 51
+rect 93 42 96 59
+rect 102 25 105 47
+rect 111 33 114 47
+rect 120 42 123 51
+rect 129 25 132 47
+rect 165 42 168 51
+rect 174 42 177 59
+<< m4contact >>
+rect 92 59 97 64
+rect 173 59 178 64
+rect 11 51 16 56
+rect 47 51 52 56
+rect 83 51 88 56
+rect 119 51 124 56
+rect 164 51 169 56
+rect 29 28 34 33
+rect 56 28 61 33
+rect 110 28 115 33
+rect 101 20 106 25
+rect 128 20 133 25
+<< metal4 >>
+rect 97 60 173 63
+rect 16 52 47 55
+rect 88 52 119 55
+rect 124 52 164 55
+rect 34 29 56 32
+rect 61 29 110 32
+rect 106 21 128 24
+use DFF_IN  FF
+timestamp 1796143324
+transform 1 0 0 0 1 0
+box 0 0 180 100
+<< labels >>
+rlabel metal1 155 36 159 40 0 D
+port 1 nsew
+rlabel metal4 83 52 88 55 0 CLK
+port 2 nsew
+rlabel metal1 38 36 42 40 0 Q
+port 3 nsew
+rlabel metal1 2 36 6 40 0 QB
+port 4 nsew
+rlabel m2contact 197 90 205 94 0 vdd
+port 5 nsew
+rlabel m2contact 211 0 219 4 0 gnd
+port 6 nsew
+rlabel metal4 92 60 97 63 0 FF_X
+rlabel metal4 101 21 106 24 0 FF_Y
+rlabel metal4 29 29 34 32 0 FF_Z
+rlabel metal4 11 52 16 55 0 FF_zb
+<< end >>
